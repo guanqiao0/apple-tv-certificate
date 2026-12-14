@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadCertificateFileName</key>
+			<string>Surge Generated CA 588CC6D8.crt</string>
+			<key>PayloadContent</key>
+			<data>
+			MIIDdTCCAl2gAwIBAgIQKlrkplXJ5NkwqOQ5wGQEHzANBgkqhkiG
+			9w0BAQsFADBMMSQwIgYDVQQKDBtTdXJnZSBHZW5lcmF0ZWQgQ0Eg
+			NTg4Q0M2RDgxJDAiBgNVBAMMG1N1cmdlIEdlbmVyYXRlZCBDQSA1
+			ODhDQzZEODAeFw0yNjEyMTQwOTE2MjlaFw0zNjEyMTEwOTE2Mjla
+			MEwxJDAiBgNVBAoMG1N1cmdlIEdlbmVyYXRlZCBDQSA1ODhDQzZE
+			ODEkMCIGA1UEAwwbU3VyZ2UgR2VuZXJhdGVkIENBIDU4OENDNkQ4
+			MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0zCMwx+s
+			D/c977ndPeYTqrH92IhvFMBp6pTCAJ4hlgiIk6/9y5kr5Pisk0J+
+			+fRiUh/5nfZ++Ewjy0QPzoDPFaXr+D0Ozn5QanBAinZtkxA4bKTC
+			X7YDbq0VHSi9WShdlq2doC3z7uoDgoF19bhFF1wLvH3eJXYhtsJx
+			86YKXpZZg9cFuWAM9WR6NE829VBCFHwFdnkSI3/sQpdFdAOGIZ8n
+			Rj7VWRw/PPd/g1YxpfQXwk2hB7HFUm+6obRaJ+MXbpZNnKflbuw5
+			pRNfCuD6uYYdAigoHhh+zIqLivlmNBsFN0hGJiVa1ZRShHFqJrfs
+			kagoSJEJWqaPB5ZXiQ/GuQIDAQABo1MwUTAPBgNVHRMBAf8EBTAD
+			AQH/MB0GA1UdDgQWBBSVnxeSBU1H0kytlzcmqQOLOPvobzAfBgNV
+			HSMEGDAWgBSVnxeSBU1H0kytlzcmqQOLOPvobzANBgkqhkiG9w0B
+			AQsFAAOCAQEAEF+E0p05oLVNNXGe3QGE5EcI3E1fy/jl6tFw/85y
+			0Xme7kbbvP7C71nEVF9QBm6JwomvxGVIkQ3J6gTFUdOKLqmYhvaK
+			Q+j0kWHAe1TssumIkoq7tvqYZBLAjeheD0JyLOvTo25UefK7KbjL
+			Usv9SR8BeFjoTXmhyiNzIqCxuIu7rajkinDq6RDBX3AlW1YVuylP
+			/FhpQHefTS8oYQpUBtQpSzn8gB8Pi+a6M8qHLCfW7/oET7QcgPiS
+			glJW5+FMLwelvDZV4oXIyQLNRnKR5Q8fD2I38EaxdCC2jSb46Tue
+			DGttXrAliUTtZOXQDdCJMz7FKDL1GZWS6B3o+So1Yg==
+			</data>
+			<key>PayloadDescription</key>
+			<string>Installs the user-provided Surge CA public certificate for HTTPS inspection on Apple TV.</string>
+			<key>PayloadDisplayName</key>
+			<string>Surge Generated CA 588CC6D8</string>
+			<key>PayloadIdentifier</key>
+			<string>com.guanqiao.surge-ca-588cc6d8.certificate</string>
+			<key>PayloadType</key>
+			<string>com.apple.security.root</string>
+			<key>PayloadUUID</key>
+			<string>468503E1-F975-4473-B05D-1F06E0612A45</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Installs your own Surge Generated CA 588CC6D8 certificate on Apple TV. This certificate grants HTTPS interception trust; enable only when needed.</string>
+	<key>PayloadDisplayName</key>
+	<string>Surge CA 588CC6D8 (Apple TV)</string>
+	<key>PayloadIdentifier</key>
+	<string>com.guanqiao.surge-ca-588cc6d8</string>
+	<key>PayloadOrganization</key>
+	<string>Personal Surge certificate</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>0803CA7E-0CDE-4653-B7F4-BC5E1DE91FF6</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
